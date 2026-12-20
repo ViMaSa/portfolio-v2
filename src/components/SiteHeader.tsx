@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { useRef, useState } from "react";
 
 const links = [
   { href: "/", label: "Home" },
@@ -14,17 +14,23 @@ const links = [
 ];
 
 export default function SiteHeader() {
+  const toggle = useRef<HTMLButtonElement>(null);
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="site-header">
+    <header className="site-header" onKeyDown={event => {
+      if (open && event.key === "Escape") {
+        setOpen(false);
+        toggle.current?.focus();
+      }
+    }}>
       <div className="container-wide header-inner">
         <Link href="/" className="brand" onClick={() => setOpen(false)} aria-label="ViMaSa.dev home">
           <span className="brand-mark" aria-hidden="true">&lt;/&gt;</span>
           <span>ViMaSa<span className="brand-dot">.</span>dev</span>
         </Link>
-        <button className="menu-button" type="button" aria-expanded={open} aria-controls="main-navigation" onClick={() => setOpen(!open)}>
+        <button ref={toggle} className="menu-button" type="button" aria-expanded={open} aria-controls="main-navigation" onClick={() => setOpen(!open)}>
           {open ? "Close" : "Menu"}
         </button>
         <nav id="main-navigation" aria-label="Primary navigation" className={`main-nav ${open ? "nav-open" : ""}`}>
