@@ -11,7 +11,7 @@ export default function HomePage() {
       <div className="hero-copy">
         <p className="eyebrow hero-eyebrow"><span className="status-dot"/> SOFTWARE ENGINEER · BUILDING WHAT&apos;S NEXT</p>
         <h1>Software engineer.<br/>Curious <span className="gradient-text">builder.</span><br/>Lifelong learner.</h1>
-        <p className="hero-description">I&apos;m Victor. I build practical software across web applications, APIs, and data workflows—and I like turning interesting ideas into things people can actually use.</p>
+        <p className="hero-description">I&apos;m Victor Sarmiento, a full-stack engineer based in Las Vegas. I spent nearly three years building healthcare software at Silversheet. Today I work on registration for RebelHacks and am open to relocating to Seattle.</p>
         <div className="actions">
           <Link className="button-primary" href="/projects">
             View my work
@@ -22,13 +22,7 @@ export default function HomePage() {
             Get to know me
           </Link>
 
-          <a
-            className="button-outline"
-            href="/resume/Victor_Sarmiento_Resume.pdf"
-            download="Victor_Sarmiento_Resume.pdf"
-          >
-            ↓ Download Résumé
-          </a>
+          <Link className="button-outline" href="/experience">Experience &amp; education</Link>
         </div>
         <div className="social-links">
           <a href="https://github.com/ViMaSa" target="_blank" rel="noopener noreferrer">
@@ -78,8 +72,8 @@ export default function HomePage() {
 
     <div className="container-wide highlights">
       <div>
-        <strong>3+ years</strong>
-        <span>Production engineering</span>
+        <strong>Rails + React</strong>
+        <span>Healthcare software</span>
       </div>
       <div>
         <strong>Full-stack</strong>
@@ -90,8 +84,8 @@ export default function HomePage() {
         <span>B.S. Computer Science · Dec 2026</span>
       </div>
       <div>
-        <strong>Always building</strong>
-        <span>Professional work and side projects</span>
+        <strong>2nd place</strong>
+        <span>UNLV Senior Design · Computer Science</span>
       </div>
     </div>
 
