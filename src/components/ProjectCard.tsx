@@ -10,7 +10,17 @@ export default function ProjectCard({ project }: { project: Project }) {
         <h3><Link href={`/projects/${project.slug}`}>{project.title}</Link></h3>
         <p>{project.summary}</p>
         <div className="tech-tags">{project.stack.slice(0, 4).map(tech => <span key={tech}>{tech}</span>)}</div>
-        <Link aria-label={`Explore ${project.title}`} className="text-link" href={`/projects/${project.slug}`}>{project.slug === "unlv-parking" ? "Try the demo" : "Explore project"} <span aria-hidden="true">↗</span></Link>
+        <div className="project-links">
+          <Link className="text-link" href={`/projects/${project.slug}`}>
+            Project details<span className="sr-only"> for {project.title}</span> →
+          </Link>
+          {project.demo && (
+            <a className="text-link" href={project.demo} target="_blank" rel="noopener noreferrer">
+              {project.slug === "unlv-parking" ? "Live prototype" : "Live site"}
+              <span className="sr-only"> for {project.title} (opens in a new tab)</span> ↗
+            </a>
+          )}
+        </div>
       </div>
     </article>
   );

@@ -292,8 +292,29 @@ html { scroll-padding-top: 90px; }
 .portrait .profile-photo-frame { max-width: none; border: 1px solid #f0c98970; border-radius: 48% 48% 14px 14px; }
 .social-links, .card-heading, .actions { flex-wrap: wrap; }
 .social-links, .project-card p { font-size: 15px; }
-.button-primary, .header-cta { background: #f0c989; color: #091523; }
-.button-primary:hover, .header-cta:hover { background: #ffe2b4; color: #091523; }
+.button-primary, .header-cta {
+  background: #f6ff52;
+  color: #091523;
+  box-shadow: inset 0 1px 2px #ffffbd, 0 0 16px #efff4133;
+}
+.button-primary:hover, .header-cta:hover {
+  background: #fbff90;
+  color: #091523;
+  box-shadow: 0 0 22px #efff4155;
+}
+.project-links { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.career-results {
+  display: grid;
+  gap: 10px;
+  margin-block: 20px;
+  border-left: 2px solid #f0c989;
+  padding-left: 16px;
+  color: #c3d4e8;
+  font-size: 15px;
+  line-height: 1.5;
+  max-width: 60ch;
+}
+.career-results strong { color: #fff; font-weight: 700; }
 .work-block { padding-block: 40px 62px; border-top: 1px solid var(--border); }
 .project-card:focus-within { border-color: var(--aqua); }
 .timeline-item summary { cursor: pointer; color: #dbebff; font-size: 18px; font-weight: 650; padding-block: 10px; }

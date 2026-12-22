@@ -27,6 +27,7 @@ export const projects: Project[] = [
     stack: ["Next.js", "React", "TypeScript", "Leaflet"],
     status: "Academic",
     category: "Academic",
+    demo: "https://cs-472-better-parking.vercel.app/",
     repo: "https://github.com/EthanT-young/CS-472-better-parking",
   },
   {
@@ -42,6 +43,7 @@ export const projects: Project[] = [
   },
   {
     slug: "rebelhacks",
+    demo: "https://rebelhacks.com/",
     title: "RebelHacks Portal",
     eyebrow: "Software engineering internship",
     summary: "Built registration controls and a responsive waiting room for UNLV’s annual hackathon.",

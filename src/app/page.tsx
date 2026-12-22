@@ -13,10 +13,14 @@ export default function HomePage() {
           <h1>Victor <span>Sarmiento</span></h1>
           <p className="hero-description">
             I build web applications with React, TypeScript and Ruby on Rails.
-            At Silversheet, I helped healthcare providers sign enrollment documents
-            online. Now I build registration tools for RebelHacks.
+            I spent nearly three years at Silversheet and now build registration tools for RebelHacks.
           </p>
-          <p className="availability">Las Vegas, NV · Open to Seattle relocation and remote work</p>
+          <ul className="career-results" aria-label="Career highlights">
+            <li><strong>As little as 5 minutes</strong> to review and sign documents online at Silversheet, down from up to two weeks by mail.</li>
+            <li>My product carousel ranked among the <strong>5 most-clicked features</strong> at HomeSavvyDeals.</li>
+            <li><strong>2nd place</strong> in Computer Science for our UNLV Parking team at Senior Design.</li>
+          </ul>
+          <p className="availability">I’m looking to relocate to Seattle or San Diego. I’m also open to Las Vegas and remote roles.</p>
           <div className="actions">
             <a className="button-primary" href="#work">Explore projects ↓</a>
             <a className="button-outline" download href="/resume/Victor_Sarmiento_Resume.pdf">Download résumé (PDF)</a>
