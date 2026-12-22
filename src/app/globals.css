@@ -342,3 +342,8 @@ html { scroll-padding-top: 90px; }
   .stalls { grid-template-columns: repeat(2, 1fr); }
   .lab-controls label { flex-basis: 100%; }
 }
+
+.parking-views { display: grid; gap: 32px; margin-bottom: 40px; }
+.parking-views a { display: block; border-radius: 12px; overflow: hidden; cursor: zoom-in; }
+.parking-views img { display: block; width: 100%; height: auto; }
+.parking-views figcaption { margin-top: 10px; color: #c3d4e8; font-size: 15px; line-height: 1.6; }

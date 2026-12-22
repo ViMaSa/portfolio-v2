@@ -1,10 +1,22 @@
+import Image from "next/image";
 import Link from "next/link";
 import type { Project } from "@/data/projects";
 
 export default function ProjectCard({ project }: { project: Project }) {
   return (
     <article className="project-card">
-      <div className="project-art" aria-hidden="true"><span>{project.slug === "unlv-parking" ? "P" : project.title === "H.O.S.T." ? "HOST" : project.title === "RebelHacks Portal" ? "RH" : project.title === "HomeSavvyDeals" ? "HSD" : "F1"}</span><div className="project-art-ring"/></div>
+      {project.slug === "unlv-parking" ? (
+        <div className="project-art">
+          <Image src="/images/parking-overview.webp" alt="" fill
+            sizes="(max-width: 760px) 100vw, (max-width: 1040px) 50vw, 390px"
+            className="object-cover object-top" />
+        </div>
+      ) : (
+        <div className="project-art" aria-hidden="true">
+          <span>{project.title === "H.O.S.T." ? "HOST" : project.title === "RebelHacks Portal" ? "RH" : project.title === "HomeSavvyDeals" ? "HSD" : "F1"}</span>
+          <div className="project-art-ring" />
+        </div>
+      )}
       <div className="project-card-body">
         <div className="card-heading"><span className="eyebrow">{project.eyebrow}</span><span className="status-chip">{project.status}</span></div>
         <h3><Link href={`/projects/${project.slug}`}>{project.title}</Link></h3>
