@@ -6,6 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
+    "postbuild": "npm run check:portfolio",
+    "check:portfolio": "node scripts/check-portfolio.mjs",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit"
   },
